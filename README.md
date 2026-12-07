@@ -68,7 +68,8 @@ yyerror(char*s)
 }
 ```
 # Output
-![1000122845](https://github.com/user-attachments/assets/f3501942-0f55-4e18-be00-9298008c2cdb)
+<img width="1480" height="753" alt="Screenshot 2026-12-07 104411" src="https://github.com/user-attachments/assets/a1c0c085-b8b4-46b3-b91b-e0c9925ca339" />
+
 
 # Result
 A YACC program to recognize a valid variable which starts with a letter followed by any number of letters or digits is executed successfully and the output is verified.
